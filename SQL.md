@@ -1,4 +1,4 @@
-`USE [ERP_SALU]
+USE [ERP_SALU]
 GO
 
 -- DELETE FROM [dbo].[SMR_T_FACTURA_BOLETA_ELECTRONICA_INFO]
@@ -1083,4 +1083,4 @@ begin
 end
 
 close cursor_detail
-deallocate cursor_detail`
+deallocate cursor_detail
