@@ -31,4 +31,4 @@ SELECT TOP (SELECT COUNT(*) FROM [dbo].[T_FACTURA_BOLETA_ELECTRONICA_DETALLE_INF
  WHERE [C_ID] in (select [C_ID] from [dbo].[T_FACTURA_BOLETA_ELECTRONICA_INFO]
                               WHERE [C_FEC_CREA_FACE] between @startDate AND @endDate)) * FROM [dbo].[T_FACTURA_BOLETA_ELECTRONICA_DETALLE_INFO]
  WHERE [C_ID] in (select [C_ID] from [dbo].[T_FACTURA_BOLETA_ELECTRONICA_INFO]
-                           
+                              WHERE [C_FEC_CREA_FACE] between @startDate AND @endDate)                           
