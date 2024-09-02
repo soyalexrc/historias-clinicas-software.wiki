@@ -1,4 +1,4 @@
-`USE [ERP_SALU]
+USE [ERP_SALU]
 GO
 
 DECLARE	@return_value int
@@ -11,4 +11,4 @@ EXEC	@return_value = [dbo].[SMR_searchFacturaBoletaElectronicaDetalleInfoByDateR
 
 SELECT	'Return Value' = @return_value
 
-GO`
+GO
